@@ -8,7 +8,7 @@
   2. Rose 只能分析人和小鼠的超级增强子；
   3. Rose 的代码结构不是很好。
 
-     同时，我会转用一些新的方法重写部分内容。
+  同时，我会转用一些新的方法重写部分内容。
 
 * English Introduction
 
@@ -20,4 +20,4 @@
   2. Rose can only analysis SE for human and mice.
   3. The code structure of rose is not very good.
 
-     otherwise, I will reprogram some content with new way.
+  otherwise, I will reprogram some content with new way.
