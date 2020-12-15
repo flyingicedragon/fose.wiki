@@ -1,0 +1,24 @@
+* Home
+** 中文介绍
+
+   FOSE (finder of super-enhancers) 拉取自https://bitbucket.org/young_computation/rose.git。考虑到rose已经多年没有更新，我决定建立一个新的仓库并进行维护。
+
+   我认为 rose 存在一些不足并决定解决它们。
+
+   1. Rose 必须在存储代码位置的目录运行；
+   2. Rose 只能分析人和小鼠的超级增强子；
+   3. Rose 的代码结构不是很好。
+
+      同时，我会转用一些新的方法重写部分内容。
+
+** English Introduction
+
+   FOSE (finder of super-enhancers) is forked from https://bitbucket.org/young_computation/rose.git. As rose has not been updated for a long time, I decided to fork a new repository and maintain it.
+
+   I think there are some problems in rose and I will try to solve them.
+
+   1. Rose must be run from directory in which it is stored.
+   2. Rose can only analysis SE for human and mice.
+   3. The code structure of rose is not very good.
+
+      otherwise, I will reprogram some content with new way.
